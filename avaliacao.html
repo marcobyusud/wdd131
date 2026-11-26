@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Confirmação de envio da avaliação de produto com contador salvo em localStorage, criado por Marco Antonio para WDD 131.">
+  <meta name="author" content="Marco Antonio">
+  <title>Avaliação Enviada - WDD 131</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/formulario.css">
+  <script src="scripts/avaliacao.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Avaliação Enviada</h1>
+  </header>
+
+  <main>
+    <section class="confirmation-card" aria-labelledby="titulo-confirmacao">
+      <div class="status-badge" aria-hidden="true">✓</div>
+      <h2 id="titulo-confirmacao">Obrigado pela sua avaliação!</h2>
+      <p class="confirmation-message">
+        Recebemos sua opinião sobre o produto. Sua contribuição ajuda outros clientes a tomarem melhores decisões.
+      </p>
+
+      <div class="counter-box" role="status" aria-live="polite">
+        <span class="counter-label">Total de avaliações enviadas neste navegador:</span>
+        <strong class="counter-value" id="contadorAvaliacoes">0</strong>
+      </div>
+
+      <div class="review-summary" id="resumoAvaliacao"></div>
+
+      <div class="confirmation-actions">
+        <a class="back-link" href="formulario.html">Enviar outra avaliação</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>©<span id="anoatual"></span> Marco Antonio · Bauru-SP</p>
+    <p id="ultimaModificacao"></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulário de avaliação de produto responsivo e acessível criado por Marco Antonio para a atividade S05 do curso WDD 131.">
+  <meta name="author" content="Marco Antonio">
+  <title>Avaliação do Produto - WDD 131</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/formulario.css">
+  <script src="scripts/formulario.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Avaliação do Produto</h1>
+  </header>
+
+  <main>
+    <form class="review-form" method="get" action="avaliacao.html">
+      <p class="form-note">Campos marcados com <span class="obrigatorio" aria-hidden="true">*</span> são obrigatórios.</p>
+
+      <div class="form-group">
+        <label class="field-label" for="nomeProduto">
+          Nome do Produto <span class="obrigatorio" aria-hidden="true">*</span>
+        </label>
+        <select id="nomeProduto" name="produto" required>
+          <option value="" disabled selected>Selecione um Produto...</option>
+        </select>
+      </div>
+
+      <fieldset class="form-group rating-fieldset">
+        <legend class="field-label">
+          Classificação Geral <span class="obrigatorio" aria-hidden="true">*</span>
+        </legend>
+        <div class="rating-options">
+          <div class="rating-item">
+            <label for="estrela1">
+              <span class="stars" aria-hidden="true">&star;</span>
+              <span class="sr-only">1 estrela</span>
+            </label>
+            <input type="radio" id="estrela1" name="classificacao" value="1" required>
+          </div>
+          <div class="rating-item">
+            <label for="estrela2">
+              <span class="stars" aria-hidden="true">&star;&star;</span>
+              <span class="sr-only">2 estrelas</span>
+            </label>
+            <input type="radio" id="estrela2" name="classificacao" value="2" required>
+          </div>
+          <div class="rating-item">
+            <label for="estrela3">
+              <span class="stars" aria-hidden="true">&star;&star;&star;</span>
+              <span class="sr-only">3 estrelas</span>
+            </label>
+            <input type="radio" id="estrela3" name="classificacao" value="3" required>
+          </div>
+          <div class="rating-item">
+            <label for="estrela4">
+              <span class="stars" aria-hidden="true">&star;&star;&star;&star;</span>
+              <span class="sr-only">4 estrelas</span>
+            </label>
+            <input type="radio" id="estrela4" name="classificacao" value="4" required>
+          </div>
+          <div class="rating-item">
+            <label for="estrela5">
+              <span class="stars" aria-hidden="true">&star;&star;&star;&star;&star;</span>
+              <span class="sr-only">5 estrelas</span>
+            </label>
+            <input type="radio" id="estrela5" name="classificacao" value="5" required>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="form-group">
+        <label class="field-label" for="dataInstalacao">
+          Data de Instalação <span class="obrigatorio" aria-hidden="true">*</span>
+        </label>
+        <input type="date" id="dataInstalacao" name="dataInstalacao" required>
+      </div>
+
+      <fieldset class="form-group checkbox-fieldset">
+        <legend class="field-label">
+          Quais recursos você achou úteis no produto?
+          <span class="instrucao">(Marque todos que se aplicam)</span>
+        </legend>
+        <div class="checkbox-list">
+          <div class="checkbox-item">
+            <input type="checkbox" id="recursoDurabilidade" name="recursos" value="Durabilidade">
+            <label for="recursoDurabilidade">Durabilidade</label>
+          </div>
+          <div class="checkbox-item">
+            <input type="checkbox" id="recursoFacilidade" name="recursos" value="Facilidade de Uso">
+            <label for="recursoFacilidade">Facilidade de Uso</label>
+          </div>
+          <div class="checkbox-item">
+            <input type="checkbox" id="recursoDesempenho" name="recursos" value="Desempenho">
+            <label for="recursoDesempenho">Desempenho</label>
+          </div>
+          <div class="checkbox-item">
+            <input type="checkbox" id="recursoDesign" name="recursos" value="Design">
+            <label for="recursoDesign">Design</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="form-group">
+        <label class="field-label" for="avaliacaoEscrita">
+          Avaliação Escrita <span class="opcional">(Opcional)</span>
+        </label>
+        <textarea id="avaliacaoEscrita" name="avaliacaoEscrita" rows="5" placeholder="Compartilhe sua experiência com o produto..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label class="field-label" for="nomeUsuario">
+          Seu Nome <span class="opcional">(Opcional)</span>
+        </label>
+        <input type="text" id="nomeUsuario" name="nomeUsuario" autocomplete="name" placeholder="Digite seu nome">
+      </div>
+
+      <div class="form-actions">
+        <input type="submit" value="Publicar Avaliação">
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>©<span id="anoatual"></span> Marco Antonio · Bauru-SP</p>
+    <p id="ultimaModificacao"></p>
+  </footer>
+</body>
+</html>
