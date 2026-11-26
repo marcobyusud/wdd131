@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Documento de planejamento do site Profiza para o projeto final do curso WDD 131, contendo nome do site, finalidade, cenários, esquema de cores, tipografia e wireframes.">
+  <meta name="author" content="Marco Antonio">
+  <title>Planejamento do Site — Profiza | WDD 131</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/planejamentodosite.css">
+  <script src="scripts/planejamentodosite.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-badge">
+        <img class="brand-logo" src="imagens/profiza-logo.png" alt="Logotipo da Profiza" width="133" height="62">
+      </div>
+      <div>
+        <h1 class="header-title">Planejamento do Site — Profiza</h1>
+        <p class="header-subtitle">WDD 131 · Fundamentos da Web Dinâmica · Marco Antonio</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="plan-section" aria-labelledby="titulo-nome">
+      <h2 id="titulo-nome">Nome do Site</h2>
+      <div class="site-identity">
+        <div>
+          <p><strong>Profiza — Conexão com Profissionais Autônomos em Bauru-SP</strong></p>
+          <p>
+            O nome <strong>Profiza</strong> une a ideia de “profissional” com agilidade e praticidade.
+            É curto, fácil de pronunciar, memorável e transmite imediatamente a proposta do serviço:
+            conectar pessoas que precisam de mão de obra local a prestadores autônomos de confiança
+            por meio do WhatsApp.
+          </p>
+          <p>Domínio oficial: <span class="domain-tag">profiza.net</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan-section" aria-labelledby="titulo-finalidade">
+      <h2 id="titulo-finalidade">Finalidade do Site</h2>
+      <p>
+        A finalidade do site da Profiza é servir como um portal informativo e interativo para moradores
+        e empresas de Bauru-SP encontrarem profissionais autônomos de forma simples, rápida e segura,
+        além de oferecer um canal para que prestadores de serviço se cadastrem na plataforma.
+      </p>
+      <h3>Estrutura planejada das páginas</h3>
+      <ul class="content-list">
+        <li>
+          <strong>Página Inicial:</strong> apresenta a proposta da Profiza, explica o passo a passo
+          do atendimento pelo chatbot no WhatsApp, destaca as principais categorias de serviços e
+          direciona tanto clientes quanto profissionais.
+        </li>
+        <li>
+          <strong>Catálogo de Profissionais:</strong> exibe cartões dinâmicos gerados via JavaScript
+          (usando arrays, objetos, métodos de array e template literals), com filtros por categoria
+          de serviço e opção de salvar profissionais favoritos usando <code>localStorage</code>.
+        </li>
+        <li>
+          <strong>Cadastro e Orçamento:</strong> disponibiliza um formulário HTML acessível para
+          cadastro de profissionais autônomos ou solicitação de atendimento, com validação,
+          confirmação dinâmica e histórico salvo localmente no navegador.
+        </li>
+        <li>
+          <strong>Referências:</strong> página dedicada, acessível pelo rodapé, com os créditos das
+          imagens e fontes externas utilizadas no projeto.
+        </li>
+      </ul>
+    </section>
+
+    <section class="plan-section" aria-labelledby="titulo-cenarios">
+      <h2 id="titulo-cenarios">Cenários do Público-Alvo</h2>
+      <ul class="scenario-list">
+        <li class="scenario-item">
+          <p class="scenario-question">
+            “Preciso de um eletricista ou encanador em Bauru hoje. Como encontro rapidamente um
+            profissional confiável pelo WhatsApp?”
+          </p>
+          <p class="scenario-answer">
+            O site responde na página inicial com o passo a passo da Profiza e no catálogo com
+            acesso direto aos profissionais disponíveis por categoria.
+          </p>
+        </li>
+        <li class="scenario-item">
+          <p class="scenario-question">
+            “Consigo filtrar prestadores por tipo de serviço e guardar os contatos que mais gostei
+            para consultar depois?”
+          </p>
+          <p class="scenario-answer">
+            A página de profissionais permite filtrar por categoria e favoritar prestadores,
+            mantendo a lista salva no navegador via <code>localStorage</code>.
+          </p>
+        </li>
+        <li class="scenario-item">
+          <p class="scenario-question">
+            “Sou profissional autônomo em Bauru e quero receber indicações de clientes. Onde faço
+            meu cadastro na Profiza?”
+          </p>
+          <p class="scenario-answer">
+            A página de cadastro oferece um formulário claro e direto para registrar nome,
+            especialidade, região de atendimento e contato de WhatsApp.
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="plan-section" aria-labelledby="titulo-cores">
+      <h2 id="titulo-cores">Esquema de Cores</h2>
+      <p>
+        A paleta foi extraída diretamente da identidade visual do logotipo da Profiza, combinando
+        sobriedade e confiança (grafite escuro) com dinamismo e referência direta ao WhatsApp e à
+        inovação (tons de verde), garantindo contraste adequado de acessibilidade (WCAG AA/AAA).
+      </p>
+      <div class="palette-grid">
+        <article class="color-card">
+          <div class="color-swatch swatch-grafite">
+            <span>Grafite Profiza</span>
+            <span>#1D2724</span>
+          </div>
+          <div class="color-info">
+            <h3>Primária Escura</h3>
+            <p>Usada no cabeçalho, rodapé, títulos principais e texto corrido sobre fundos claros.</p>
+          </div>
+        </article>
+
+        <article class="color-card">
+          <div class="color-swatch swatch-verde">
+            <span>Verde Profiza</span>
+            <span>#3F730B</span>
+          </div>
+          <div class="color-info">
+            <h3>Secundária / Ação</h3>
+            <p>Usada em botões principais (CTA), subtítulos, bordas de destaque e filtros ativos.</p>
+          </div>
+        </article>
+
+        <article class="color-card">
+          <div class="color-swatch swatch-lima">
+            <span>Verde Lima</span>
+            <span>#84C42B</span>
+          </div>
+          <div class="color-info">
+            <h3>Acento sobre Escuro</h3>
+            <p>Usada em detalhes do cabeçalho, links e informações de destaque no rodapé escuro.</p>
+          </div>
+        </article>
+
+        <article class="color-card">
+          <div class="color-swatch swatch-fundo">
+            <span>Neutro Claro</span>
+            <span>#F6F7F4</span>
+          </div>
+          <div class="color-info">
+            <h3>Fundo e Superfície</h3>
+            <p>Usada como fundo principal da página em contraste com cartões brancos (<code>#FFFFFF</code>).</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="plan-section" aria-labelledby="titulo-tipografia">
+      <h2 id="titulo-tipografia">Tipografia</h2>
+      <p>
+        Foram selecionadas duas fontes modernas e altamente legíveis do Google Fonts para criar
+        hierarquia visual clara entre títulos e texto corrido:
+      </p>
+      <div class="typography-grid">
+        <article class="font-card">
+          <h3>Poppins (SemiBold 600 e Bold 700)</h3>
+          <p class="font-sample-heading">Conectando você aos melhores profissionais</p>
+          <p>
+            <strong>Aplicação:</strong> títulos (<code>h1</code>, <code>h2</code>, <code>h3</code>),
+            itens do menu de navegação, rótulos de destaque e botões de ação.
+          </p>
+        </article>
+
+        <article class="font-card">
+          <h3>Inter (Regular 400, Medium 500 e SemiBold 600)</h3>
+          <p class="font-sample-body">
+            Encontre eletricistas, encanadores, técnicos e outros autônomos em Bauru de forma
+            prática, rápida e direta pelo WhatsApp.
+          </p>
+          <p>
+            <strong>Aplicação:</strong> parágrafos, descrições de cartões, listas, textos de
+            formulários e conteúdo informativo do corpo da página.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="plan-section" aria-labelledby="titulo-wireframes">
+      <h2 id="titulo-wireframes">Wireframes da Página Inicial</h2>
+      <p>
+        Os esboços abaixo representam a organização estrutural da página inicial da Profiza nas
+        visualizações móvel (mobile-first) e para área de trabalho ampla (desktop):
+      </p>
+      <div class="wireframe-grid">
+        <figure class="wireframe-figure">
+          <img class="wireframe-mobile-img" src="imagens/wireframe-mobile.svg" alt="Wireframe da página inicial da Profiza em visualização móvel com layout em coluna única" width="360" height="760" loading="lazy">
+          <figcaption>Visualização Móvel (Retrato)</figcaption>
+        </figure>
+
+        <figure class="wireframe-figure">
+          <img src="imagens/wireframe-desktop.svg" alt="Wireframe da página inicial da Profiza em visualização para área de trabalho ampla com layout em múltiplas colunas" width="900" height="620" loading="lazy">
+          <figcaption>Visualização Ampla (Área de Trabalho)</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>©<span id="anoatual"></span> Marco Antonio · Profiza · Bauru-SP</p>
+    <p><a href="../index.html">Voltar para a página principal do curso</a></p>
+    <p id="ultimaModificacao"></p>
+  </footer>
+</body>
+</html>

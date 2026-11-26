@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 760" width="360" height="760" role="img" aria-labelledby="mobileTitle mobileDesc">
+  <title id="mobileTitle">Wireframe da página inicial da Profiza em visualização móvel</title>
+  <desc id="mobileDesc">Esboço em coluna única para dispositivos móveis contendo cabeçalho com logotipo e botão de menu, seção hero com título e botão de ação, três passos de como funciona empilhados, categorias de serviços, bloco de chamada para cadastro e rodapé.</desc>
+
+  <!-- Fundo da moldura do dispositivo -->
+  <rect x="4" y="4" width="352" height="752" rx="18" fill="#ffffff" stroke="#1d2724" stroke-width="2"/>
+
+  <!-- Cabeçalho -->
+  <rect x="16" y="18" width="328" height="52" rx="6" fill="#1d2724"/>
+  <rect x="28" y="30" width="96" height="28" rx="4" fill="#f6f7f4"/>
+  <text x="76" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1d2724" text-anchor="middle">LOGO Profiza</text>
+  <rect x="296" y="30" width="34" height="28" rx="4" fill="#3f730b"/>
+  <line x1="304" y1="39" x2="322" y2="39" stroke="#ffffff" stroke-width="2.5"/>
+  <line x1="304" y1="44" x2="322" y2="44" stroke="#ffffff" stroke-width="2.5"/>
+  <line x1="304" y1="49" x2="322" y2="49" stroke="#ffffff" stroke-width="2.5"/>
+
+  <!-- Seção Hero -->
+  <rect x="16" y="84" width="328" height="214" rx="8" fill="#f6f7f4" stroke="#9aa5a0" stroke-width="1.5"/>
+  <text x="180" y="110" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1d2724" text-anchor="middle">TÍTULO PRINCIPAL (H1)</text>
+  <rect x="40" y="122" width="280" height="10" rx="3" fill="#c7d0cb"/>
+  <rect x="64" y="138" width="232" height="10" rx="3" fill="#c7d0cb"/>
+  <rect x="92" y="160" width="176" height="32" rx="6" fill="#3f730b"/>
+  <text x="180" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">Botão CTA: Buscar no WhatsApp</text>
+  <rect x="40" y="204" width="280" height="80" rx="6" fill="#dde4df" stroke="#7d8a84" stroke-dasharray="5 4"/>
+  <line x1="40" y1="204" x2="320" y2="284" stroke="#9aa5a0" stroke-width="1"/>
+  <line x1="320" y1="204" x2="40" y2="284" stroke="#9aa5a0" stroke-width="1"/>
+  <text x="180" y="248" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#1d2724" text-anchor="middle">Imagem Hero / Ilustração</text>
+
+  <!-- Seção Como Funciona -->
+  <text x="180" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1d2724" text-anchor="middle">COMO FUNCIONA (3 PASSOS)</text>
+  <rect x="16" y="336" width="328" height="44" rx="6" fill="#f6f7f4" stroke="#9aa5a0"/>
+  <text x="180" y="362" font-family="Arial, sans-serif" font-size="12" fill="#1d2724" text-anchor="middle">1. Escolha o serviço desejado</text>
+
+  <rect x="16" y="390" width="328" height="44" rx="6" fill="#f6f7f4" stroke="#9aa5a0"/>
+  <text x="180" y="416" font-family="Arial, sans-serif" font-size="12" fill="#1d2724" text-anchor="middle">2. Receba contatos pelo WhatsApp</text>
+
+  <rect x="16" y="444" width="328" height="44" rx="6" fill="#f6f7f4" stroke="#9aa5a0"/>
+  <text x="180" y="470" font-family="Arial, sans-serif" font-size="12" fill="#1d2724" text-anchor="middle">3. Combine direto com o profissional</text>
+
+  <!-- Categorias em Destaque -->
+  <text x="180" y="514" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#1d2724" text-anchor="middle">CATEGORIAS EM DESTAQUE</text>
+  <rect x="16" y="526" width="158" height="58" rx="6" fill="#eef4e7" stroke="#3f730b"/>
+  <text x="95" y="559" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1d2724" text-anchor="middle">Elétrica</text>
+
+  <rect x="186" y="526" width="158" height="58" rx="6" fill="#eef4e7" stroke="#3f730b"/>
+  <text x="265" y="559" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1d2724" text-anchor="middle">Hidráulica</text>
+
+  <rect x="16" y="594" width="158" height="58" rx="6" fill="#eef4e7" stroke="#3f730b"/>
+  <text x="95" y="627" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1d2724" text-anchor="middle">Manutenção</text>
+
+  <rect x="186" y="594" width="158" height="58" rx="6" fill="#eef4e7" stroke="#3f730b"/>
+  <text x="265" y="627" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#1d2724" text-anchor="middle">Ver Catálogo →</text>
+
+  <!-- Chamada para Cadastro -->
+  <rect x="16" y="664" width="328" height="32" rx="6" fill="#3f730b"/>
+  <text x="180" y="684" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">É autônomo? Cadastre-se na Profiza</text>
+
+  <!-- Rodapé -->
+  <rect x="16" y="706" width="328" height="38" rx="6" fill="#1d2724"/>
+  <text x="180" y="723" font-family="Arial, sans-serif" font-size="10" fill="#ffffff" text-anchor="middle">© Profiza · Bauru-SP · Referências</text>
+  <text x="180" y="737" font-family="Arial, sans-serif" font-size="9" fill="#84c42b" text-anchor="middle">Última modificação</text>
+</svg>
