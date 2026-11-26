@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página sobre Bauru, São Paulo: dados gerais, clima, cálculo de sensação térmica e principais atrações do que fazer na cidade. Atividade S03 de WDD 131.">
+  <meta name="author" content="Marco Antonio">
+  <title>Bauru - SP | WDD 131</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/local.css">
+  <script src="scripts/local.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Bauru - SP</h1>
+  </header>
+
+  <main>
+    <div class="hero">
+      <picture>
+        <source srcset="imagens/bauru-grande.webp" media="(min-width: 768px)">
+        <img src="imagens/bauru-pequeno.webp" alt="Anfiteatro do Parque Vitória Régia e vista panorâmica de Bauru, São Paulo" width="769" height="576">
+      </picture>
+
+      <section class="card data-card" aria-labelledby="dados-titulo">
+        <h2 id="dados-titulo">Dados</h2>
+        <dl class="info-list">
+          <dt>Área:</dt>
+          <dd>667,68 km²</dd>
+          <dt>População:</dt>
+          <dd>379.146 (IBGE)</dd>
+          <dt>Estado:</dt>
+          <dd>São Paulo (SP)</dd>
+          <dt>Região:</dt>
+          <dd>Centro-Oeste Paulista</dd>
+          <dt>Altitude:</dt>
+          <dd>526 m</dd>
+          <dt>Gentílico:</dt>
+          <dd>Bauruense</dd>
+          <dt>Fuso Horário:</dt>
+          <dd>UTC-3</dd>
+          <dt>DDD:</dt>
+          <dd>+55 (14)</dd>
+        </dl>
+      </section>
+
+      <section class="card weather-card" aria-labelledby="clima-titulo">
+        <h2 id="clima-titulo" class="weather-heading">Clima</h2>
+        <img class="weather-icon" src="imagens/clima.svg" alt="Ícone de clima parcialmente nublado" width="64" height="64">
+        <dl class="info-list">
+          <dt>Temperatura:</dt>
+          <dd><span id="temperatura">26</span> °C</dd>
+          <dt>Condições:</dt>
+          <dd>Parcialmente Nublado</dd>
+          <dt>Vento:</dt>
+          <dd><span id="vento">11</span> km/h</dd>
+          <dt>Sensação Térmica:</dt>
+          <dd id="sensacao-termica"></dd>
+        </dl>
+      </section>
+    </div>
+
+    <section class="attractions" aria-labelledby="fazer-titulo">
+      <div class="attractions-container">
+        <h2 id="fazer-titulo">O que fazer em Bauru - SP</h2>
+        <p class="attractions-intro">Conhecida como a "Cidade Sem Limites", Bauru combina áreas verdes preservadas, história ferroviária, lazer ao ar livre e gastronomia marcante no interior de São Paulo.</p>
+        <div class="attractions-grid">
+          <article class="attraction-item">
+            <h3>Parque Vitória Régia</h3>
+            <p>Principal cartão-postal da cidade, reúne um amplo lago, o tradicional anfiteatro ao ar livre, pista de caminhada, eventos culturais e feiras gastronômicas nos fins de semana.</p>
+          </article>
+
+          <article class="attraction-item">
+            <h3>Jardim Botânico Municipal</h3>
+            <p>Referência na preservação do Cerrado paulista, oferece trilhas ecológicas, praça de plantas medicinais, mirante, lago com carpas e um centro de educação ambiental com entrada gratuita.</p>
+          </article>
+
+          <article class="attraction-item">
+            <h3>Zoológico Municipal de Bauru</h3>
+            <p>Um dos zoológicos mais bem avaliados do interior de São Paulo, abriga centenas de animais de dezenas de espécies em meio à mata nativa, sendo um passeio clássico para famílias.</p>
+          </article>
+
+          <article class="attraction-item">
+            <h3>Museu Ferroviário Regional</h3>
+            <p>Instalado junto à antiga Estação Central, preserva locomotivas, documentos e objetos históricos da Estrada de Ferro Noroeste do Brasil (NOB), que impulsionou o crescimento da cidade.</p>
+          </article>
+
+          <article class="attraction-item">
+            <h3>Provar o Tradicional Sanduíche Bauru</h3>
+            <p>Bauru deu nome a um dos lanches mais famosos do país. Vale experimentar a receita clássica de rosbife, queijos derretidos, tomate e picles nas lanchonetes tradicionais da cidade.</p>
+          </article>
+
+          <article class="attraction-item">
+            <h3>Calçadão da Batista e Bosque da Comunidade</h3>
+            <p>Combine compras e cafés no histórico Calçadão da Rua Batista de Carvalho com um fim de tarde tranquilo no Bosque da Comunidade, ideal para caminhadas e descanso sob as árvores.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>©<span id="anoatual"></span> 🌿 Marco Antonio 🌿 Bauru-SP, Brasil</p>
+    <p id="ultimaModificacao"></p>
+  </footer>
+</body>
+</html>
