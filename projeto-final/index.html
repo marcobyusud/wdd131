@@ -3,13 +3,113 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projeto Final - WDD 131</title>
+  <meta name="description" content="Profiza conecta moradores e empresas de Bauru-SP a profissionais autônomos de confiança pelo WhatsApp.">
+  <meta name="author" content="Marco Antonio">
+  <title>Profiza — Profissionais Autônomos em Bauru-SP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/profiza.css">
+  <script src="scripts/profiza.js" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <div class="header-container">
+      <a class="logo-link" href="index.html" aria-label="Página inicial da Profiza">
+        <img class="logo-img" src="imagens/profiza-logo.png" alt="Logotipo da Profiza" width="118" height="55">
+      </a>
+      <button class="menu-btn" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navegacaoPrincipal">☰</button>
+      <nav class="navegacao" id="navegacaoPrincipal" aria-label="Navegação principal">
+        <a href="index.html" class="ativo" aria-current="page">Início</a>
+        <a href="cadastro.html">Cadastro</a>
+      </nav>
+    </div>
+  </header>
+
   <main>
-    <h1>Projeto Final</h1>
-    <p>Este espaço será usado para o projeto final do curso WDD 131.</p>
-    <p><a href="../index.html">Voltar para a página inicial</a></p>
+    <section class="hero" aria-labelledby="tituloHero">
+      <div class="hero-texto">
+        <h1 id="tituloHero">Encontre profissionais autônomos em Bauru pelo WhatsApp</h1>
+        <p>
+          A Profiza facilita a busca por eletricistas, encanadores, pintores e técnicos de informática
+          na sua região. Informe a categoria desejada e receba contatos pelo WhatsApp.
+        </p>
+        <div class="hero-acoes">
+          <a class="btn btn-primario" href="cadastro.html?tipo=orcamento">Solicitar Orçamento</a>
+          <a class="btn btn-secundario" href="cadastro.html?tipo=profissional">Sou Autônomo</a>
+        </div>
+        <p class="resumo-status" id="resumoInicio"></p>
+      </div>
+      <img class="hero-imagem" src="imagens/hero-chatbot.svg" alt="Simulação de conversa com o chatbot da Profiza no WhatsApp" width="420" height="280">
+    </section>
+
+    <section aria-labelledby="tituloPassos">
+      <h2 class="secao-titulo" id="tituloPassos">Como funciona a Profiza</h2>
+      <p class="secao-subtitulo">
+        Em três passos simples, conectamos quem precisa de um serviço em Bauru ao profissional certo.
+      </p>
+      <div class="grade-passos">
+        <article class="card-passo">
+          <span class="passo-numero">Passo 1</span>
+          <h3>Escolha o serviço</h3>
+          <p>Selecione a categoria desejada no site ou envie uma mensagem informando o que precisa para o nosso chatbot.</p>
+        </article>
+        <article class="card-passo">
+          <span class="passo-numero">Passo 2</span>
+          <h3>Receba contatos locais</h3>
+          <p>O chatbot indica profissionais autônomos disponíveis que atendem o seu bairro em Bauru.</p>
+        </article>
+        <article class="card-passo">
+          <span class="passo-numero">Passo 3</span>
+          <h3>Combine no WhatsApp</h3>
+          <p>Converse diretamente com o profissional, peça seu orçamento e agende o melhor horário.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="tituloCategorias">
+      <h2 class="secao-titulo" id="tituloCategorias">Principais categorias de serviços</h2>
+      <p class="secao-subtitulo">
+        Selecione uma área abaixo para abrir o formulário com a categoria já preenchida.
+      </p>
+      <div class="grade-categorias" id="gradeCategorias"></div>
+    </section>
+
+    <section class="sobre-bauru" aria-labelledby="tituloBauru">
+      <picture>
+        <source srcset="imagens/bauru-grande.webp" media="(min-width: 680px)">
+        <img src="imagens/bauru-pequeno.webp" alt="Vista da cidade de Bauru, São Paulo" width="600" height="375" loading="lazy">
+      </picture>
+      <div>
+        <h2 id="tituloBauru">Feita para fortalecer o trabalho local em Bauru-SP</h2>
+        <p>
+          A Profiza nasceu em Bauru com o objetivo de aproximar moradores e prestadores de serviço
+          independentes, eliminando intermediários burocráticos e valorizando profissionais da nossa cidade.
+        </p>
+        <p>
+          Pelo site, você pode conhecer as áreas atendidas, enviar solicitações de orçamento ou
+          cadastrar seus serviços como autônomo de forma simples e rápida.
+        </p>
+      </div>
+    </section>
+
+    <section class="banner-cta" aria-labelledby="tituloCta">
+      <h2 id="tituloCta">Você é profissional autônomo em Bauru?</h2>
+      <p>
+        Cadastre seus serviços gratuitamente na Profiza e aumente suas chances de receber novos
+        clientes diretamente no seu WhatsApp.
+      </p>
+      <a class="btn btn-primario" href="cadastro.html?tipo=profissional">Fazer meu cadastro</a>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <p>©<span id="anoatual"></span> Profiza · Marco Antonio · Bauru-SP</p>
+    <p>
+      <a href="referencias.html">Referências</a> ·
+      <a href="../index.html">Página do Curso WDD 131</a>
+    </p>
+    <p id="ultimaModificacao"></p>
+  </footer>
 </body>
 </html>

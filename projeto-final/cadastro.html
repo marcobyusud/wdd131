@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cadastre-se como profissional autônomo ou solicite um orçamento de serviço em Bauru-SP pela Profiza.">
+  <meta name="author" content="Marco Antonio">
+  <title>Cadastro e Orçamento — Profiza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/profiza.css">
+  <script src="scripts/profiza.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a class="logo-link" href="index.html" aria-label="Página inicial da Profiza">
+        <img class="logo-img" src="imagens/profiza-logo.png" alt="Logotipo da Profiza" width="118" height="55">
+      </a>
+      <button class="menu-btn" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navegacaoPrincipal">☰</button>
+      <nav class="navegacao" id="navegacaoPrincipal" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="cadastro.html" class="ativo" aria-current="page">Cadastro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabecalho-pagina" aria-labelledby="tituloCadastro">
+      <h1 id="tituloCadastro">Cadastro e Solicitação de Serviço</h1>
+      <p>
+        Preencha o formulário abaixo para cadastrar seus serviços como profissional autônomo ou
+        registrar um pedido de orçamento em Bauru-SP.
+      </p>
+    </section>
+
+    <div class="layout-cadastro">
+      <section class="formulario-card" aria-labelledby="tituloForm">
+        <h2 id="tituloForm">Envie seus dados</h2>
+        <form id="formularioProfiza">
+          <fieldset class="campo">
+            <legend>Qual é o seu objetivo?</legend>
+            <div class="grupo-radio">
+              <div class="opcao-radio">
+                <input type="radio" id="tipoProfissional" name="tipoSolicitacao" value="profissional" checked required>
+                <label for="tipoProfissional">Quero me cadastrar como profissional</label>
+              </div>
+              <div class="opcao-radio">
+                <input type="radio" id="tipoOrcamento" name="tipoSolicitacao" value="orcamento" required>
+                <label for="tipoOrcamento">Quero solicitar um orçamento</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="campo">
+            <label for="nomeCompleto">Nome completo</label>
+            <input type="text" id="nomeCompleto" name="nomeCompleto" autocomplete="name" placeholder="Ex.: João Pereira" required>
+          </div>
+
+          <div class="campo">
+            <label for="telefoneWhatsapp">WhatsApp com DDD</label>
+            <input type="tel" id="telefoneWhatsapp" name="telefoneWhatsapp" autocomplete="tel" placeholder="Ex.: (14) 99999-0000" required>
+          </div>
+
+          <div class="campo">
+            <label for="bairroBauru">Bairro em Bauru</label>
+            <select id="bairroBauru" name="bairroBauru" required>
+              <option value="" disabled selected>Selecione um bairro...</option>
+              <option value="Centro">Centro</option>
+              <option value="Altos da Cidade">Altos da Cidade</option>
+              <option value="Jardim Estoril">Jardim Estoril</option>
+              <option value="Vila Falcão">Vila Falcão</option>
+              <option value="Mary Dota">Mary Dota</option>
+              <option value="Geisel">Geisel</option>
+              <option value="Jardim América">Jardim América</option>
+              <option value="Outro bairro">Outro bairro</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="categoriaServico">Categoria de serviço</label>
+            <select id="categoriaServico" name="categoriaServico" required>
+              <option value="" disabled selected>Selecione uma categoria...</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="descricaoServico">Descrição do serviço ou necessidade</label>
+            <textarea id="descricaoServico" name="descricaoServico" rows="4" placeholder="Conte brevemente quais serviços você realiza ou do que precisa..." required></textarea>
+          </div>
+
+          <input type="submit" id="botaoEnviar" class="btn btn-primario btn-enviar" value="Cadastrar como Profissional">
+        </form>
+
+        <div class="mensagem-sucesso" id="mensagemConfirmacao" role="status" aria-live="polite" hidden></div>
+      </section>
+
+      <aside class="historico-card" aria-labelledby="tituloHistorico">
+        <h2 id="tituloHistorico">Seus envios recentes</h2>
+        <p id="contadorCadastros" aria-live="polite"></p>
+        <ul class="lista-historico" id="listaHistorico"></ul>
+        <button type="button" class="btn btn-secundario" id="limparHistorico">Limpar histórico</button>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>©<span id="anoatual"></span> Profiza · Marco Antonio · Bauru-SP</p>
+    <p>
+      <a href="referencias.html">Referências</a> ·
+      <a href="../index.html">Página do Curso WDD 131</a>
+    </p>
+    <p id="ultimaModificacao"></p>
+  </footer>
+</body>
+</html>

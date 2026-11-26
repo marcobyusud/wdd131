@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" width="420" height="280" role="img" aria-labelledby="heroTitle">
+  <title id="heroTitle">Ilustração de atendimento da Profiza pelo WhatsApp</title>
+  <rect width="420" height="280" rx="16" fill="#eef4e7"/>
+  <rect x="118" y="20" width="184" height="240" rx="20" fill="#1d2724"/>
+  <rect x="130" y="38" width="160" height="204" rx="10" fill="#f6f7f4"/>
+  <rect x="130" y="38" width="160" height="34" rx="10" fill="#3f730b"/>
+  <rect x="130" y="60" width="160" height="12" fill="#3f730b"/>
+  <circle cx="148" cy="55" r="9" fill="#ffffff"/>
+  <text x="164" y="59" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">Profiza Bot</text>
+  <rect x="142" y="84" width="122" height="34" rx="8" fill="#ffffff" stroke="#d6ddd8"/>
+  <text x="150" y="99" font-family="Arial, sans-serif" font-size="9" fill="#1d2724">Olá! Qual serviço</text>
+  <text x="150" y="111" font-family="Arial, sans-serif" font-size="9" fill="#1d2724">você precisa hoje?</text>
+  <rect x="172" y="128" width="106" height="28" rx="8" fill="#dcfce7"/>
+  <text x="180" y="145" font-family="Arial, sans-serif" font-size="9" fill="#1d2724">Eletricista em Bauru</text>
+  <rect x="142" y="166" width="132" height="44" rx="8" fill="#ffffff" stroke="#d6ddd8"/>
+  <text x="150" y="181" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#3f730b">3 profissionais</text>
+  <text x="150" y="193" font-family="Arial, sans-serif" font-size="9" fill="#1d2724">encontrados perto</text>
+  <text x="150" y="204" font-family="Arial, sans-serif" font-size="9" fill="#1d2724">do seu bairro!</text>
+  <rect x="142" y="218" width="136" height="14" rx="7" fill="#d6ddd8"/>
+  <circle cx="66" cy="96" r="24" fill="#3f730b"/>
+  <path d="M58 96l6 6 12-13" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="356" cy="184" r="24" fill="#84c42b"/>
+  <path d="M346 184h20M356 174v20" stroke="#1d2724" stroke-width="4" stroke-linecap="round"/>
+</svg>
